@@ -49,7 +49,7 @@ const pathname = usePathname()
 })}
             <motion.button
               onClick={toggleTheme}
-              className="p-2 rounded-lg hover:bg-orange-600 hover:text-white dark:hover:bg-orange-600 transition-colors"
+              className="p-2 rounded-lg hover:bg-orange-600 hover:text-white  dark:hover:bg-orange-600 transition-colors"
               whileHover={{ scale: 1.1 }}
               whileTap={{ scale: 0.9 }}
             >
@@ -63,7 +63,7 @@ const pathname = usePathname()
 
           {/* Mobile Menu Button */}
         <motion.button
-            className="md:hidden p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors"
+            className="md:hidden p-2 rounded-lg hover:bg-orange-600 dark:hover:bg-orange-600 transition-colors"
             onClick={toggleMobileMenu}
             whileHover={{ scale: 1.1 }}
             whileTap={{ scale: 0.9 }}
@@ -87,7 +87,7 @@ const pathname = usePathname()
               transition={{ duration: 0.3 }}
               className="md:hidden"
             >
-              <div className="py-4 space-y-4">
+              <div className="flex flex-col items-center py-4 space-y-4">
                 {menuItems.map((item, index) => (
                   <motion.div
                     key={item.href}
@@ -97,7 +97,7 @@ const pathname = usePathname()
                   >
                     <Link
                       href={item.href}
-                      className="block py-2 hover:text-primary transition-colors"
+                      className="block py-2 hover:text-orange-600 transition-colors"
                       onClick={() => setIsMobileMenuOpen(false)}
                     >
                       {item.label}
@@ -114,7 +114,7 @@ const pathname = usePathname()
                       toggleTheme();
                       setIsMobileMenuOpen(false);
                     }}
-                    className="flex items-center py-2 hover:text-primary transition-colors"
+                    className="flex items-center py-2 hover:text-orange-600 transition-colors"
                   >
                     {theme === 'dark' ? (
                       <>
