@@ -19,7 +19,7 @@ export default function Hero() {
             className='flex justify-center items-center mb-4'
            
           >
-            <Image  src="/myimage.jpg" alt="Profile" width={150} height={150} className="rounded-full mb-4 w-55 h-55 object-cover ring-2 ring-orange-500" />
+            <Image  src="/myimages.jpg" alt="Profile" width={150} height={150} className="rounded-full mb-4 w-55 h-55 object-cover ring-2 ring-orange-500" />
           </motion.div>
          <motion.h1 
             className="text-4xl md:text-6xl font-bold mb-6"
@@ -39,7 +39,7 @@ export default function Hero() {
             {...fadeInUp}
             transition={{ delay: 0.4 }}
           >
-             Software Engineering Student | Frontend & Backend Developer 
+             Full-Stack Developer | Passionate Software Engineer 
           </motion.p>
           <motion.div 
             className="flex justify-center space-x-4 mb-8"
@@ -47,7 +47,7 @@ export default function Hero() {
             transition={{ delay: 0.5 }}
           >
             <motion.a
-              href="https://github.com/jatinderkumar56?tab=repositories"
+              href="https://github.com/jatinderkumar56"
               target="_blank"
               rel="noopener noreferrer"
               className="text-2xl text-gray-600 hover:text-orange-600 dark:text-gray-300 dark:hover:text-orange-600 transition-colors"
@@ -67,7 +67,7 @@ export default function Hero() {
               <FaLinkedin />
             </motion.a>
             <motion.a
-              href="https://twitter.com"
+              href="https://www.twitter.com"
               target="_blank"
               rel="noopener noreferrer"
               className="text-2xl text-gray-600 hover:text-orange-600 dark:text-gray-300 dark:hover:text-orange-600 transition-colors"

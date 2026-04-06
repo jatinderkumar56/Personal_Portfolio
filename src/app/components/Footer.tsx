@@ -17,7 +17,7 @@ export default function Footer() {
           
           <div className="flex space-x-6">
             <a
-              href="https://github.com/jatinderkumar56?tab=repositories"
+              href="https://github.com/jatinderkumar56"
               target="_blank"
               rel="noopener noreferrer"
               className="text-secondary  hover:text-orange-600 transition-colors"
@@ -25,7 +25,7 @@ export default function Footer() {
               <FaGithub className="h-6 w-6" />
             </a>
             <a
-              href="https://twitter.com/yourusername"
+              href="https://twitter.com"
               target="_blank"
               rel="noopener noreferrer"
               className="text-secondary  hover:text-orange-600 transition-colors"
@@ -33,7 +33,7 @@ export default function Footer() {
               <FaTwitter className="h-6 w-6" />
             </a>
             <a
-              href="https://linkedin.com/in/yourusername"
+              href="https://www.linkedin.com/in/jatinderkumardev/"
               target="_blank"
               rel="noopener noreferrer"
               className="text-secondary hover:text-orange-600 transition-colors"

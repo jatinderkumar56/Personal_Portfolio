@@ -135,7 +135,7 @@ const messagefun = (e: React.ChangeEvent<HTMLTextAreaElement>) => {
                   href="mailto:your.email@example.com"
                   className="text-secondary hover:text-orange-600"
                 >
-                  jatinder12kumar12@gmail.com
+                  jatinder12kumar12dev@gmail.com
                 </a>
               </div>
             </motion.div>
@@ -153,7 +153,7 @@ const messagefun = (e: React.ChangeEvent<HTMLTextAreaElement>) => {
                   href="tel:+1234567890"
                   className="text-secondary hover:text-orange-600"
                 >
-                 +49 1521 4095997 
+                 +49 15560 938283 
                 </a>
               </div>
             </motion.div>
